@@ -1,45 +1,45 @@
 const $ = s => document.querySelector(s);
 const pageSet = (id,n) => Array.from({length:n},(_,i)=>id+'-'+i);
 const projects = [
- ['arafta','Arafta, Season 2','Motion','Visual concept & editing · GoQuest Media',
- 'I cut raw cast footage into a season launch reel and edited the official call to action for viewers in India.',
- [1431],['!3',1494,1500,1505],3],
- ['tiny-worlds','Tiny Worlds','AI & CGI ads','Miniature ads · Tora Bika, Coffee Joy & Go Zero',
- 'What if a cup of coffee needed a construction crew? For GoQuest Media, I turned a cappuccino and a stack of biscuits into miniature worksites for Tora Bika and Coffee Joy. In the Go Zero concept film, each ice cream flavour becomes a landscape.',
- [],['!5','!6','!7','!13'],5],
- ['wedding','Gujarati wedding booklet','Print','Four-page A4 booklet & wedding stickers',
- 'I designed a four-page Gujarati booklet with floral borders, arched panels and a monogram on the back. The gallery also shows details from two wedding sticker designs in 2 × 3 and 4 × 6 inch formats.',
- ['wedding'],['wedding',1962,1959,'stickers','couple']],
- ['invitations','Birthday & baby shower','Invitations','Photoshop invitation & animated invite',
- 'For my nephew’s first birthday, I built the invitation around the word ONE. For a client’s baby shower, I used pastel illustrations and a slow reveal. ',
- ['birthday','baby'],['birthday','baby','!4']],
- ['skyline','Coffee over the skyline','AI & CGI ads','Tora Bika · CGI ad · GoQuest Media',
- 'I made a city-sized cup of cappuccino the focal point of a five-second CGI spot. The coffee pours from above the skyline into a cup that towers over the harbour.',
- [],['!14'],14],
- ['stationery','Arafta, on paper','Print','Gift stationery · Arafta production team',
- 'The production office chose a watch for the Turkish drama team. I designed the stationery around it, pairing a vintage floral print with New Icon Script and Glacial Indifference. The envelope and message card carry the same quiet palette.',
- [412],[412,1920,1923,1926]],
- ['mayora','Mayora × Kuma','Strategy','Brand partnership proposal · Canva',
- 'I put together a proposal for integrating Mayora products into the viewing experience for Kuma. The deck covers channel banners, branded thumbnails, sponsor moments and community posts.',
- ['8-0'],['8-0',...pageSet(8,27).slice(2)]],
- ['uttarayan','A sky full of kites','Motion','Uttarayan · AI concept film',
- 'I imagined Uttarayan through the rituals that lead up to a sky full of kites. The film moves from sweets in the kitchen to spools of thread and families gathering on rooftops.',
- ['v1-26','v1-10'],['!1'],1],
- ['postcards','Postcards & a personal stamp','Print','Photography, postcard design & Canva',
- 'A photograph I took of Padam Palace in Rampur became a postcard. I paired it with a personal stamp I designed in Canva and explored two more postcard designs using AI imagery.',
- [439],[439,443,'stamp',441,440]],
- ['thumbnails','Short films, one frame at a time','Design','YouTube thumbnails · AI imagery & typography',
- 'For English dubs of short films, I picked a key scene, generated imagery around it and added the title in Canva.',
- [1659],[1659,1656,1662]],
  ['drama','Drama across languages','Design','Thumbnails, posters & channel banners',
  'I designed artwork for drama audiences across Hindi, Spanish and English channels. For each title I balanced the localised lettering with the expressions of the cast. The posters include a Turkish drama project at GoQuest Media.',
  [1577],[1577,1580,1583,1617,1620,1623,282,283,296,298,299,297]],
+ ['tiny-worlds','Tiny Worlds','AI & CGI ads','Miniature ads · Tora Bika, Coffee Joy & Go Zero',
+ 'What if a cup of coffee needed a construction crew? For GoQuest Media, I turned a cappuccino and a stack of biscuits into miniature worksites for Tora Bika and Coffee Joy. In the Go Zero concept film, each ice cream flavour becomes a landscape.',
+ [],['!5','!6','!7','!13'],5],
+ ['arafta','Arafta, Season 2','Motion','Visual concept & editing · GoQuest Media',
+ 'I cut raw cast footage into a season launch reel and edited the official call to action for viewers in India.',
+ [1431],['!3',1494,1500,1505],3],
+ ['uttarayan','A sky full of kites','Motion','Uttarayan · AI concept film',
+ 'I imagined Uttarayan through the rituals that lead up to a sky full of kites. The film moves from sweets in the kitchen to spools of thread and families gathering on rooftops.',
+ ['v1-26','v1-10'],['!1'],1],
+ ['stationery','Arafta, on paper','Print','Gift stationery · Arafta production team',
+ 'The production office chose a watch for the Turkish drama team. I designed the stationery around it, pairing a vintage floral print with New Icon Script and Glacial Indifference. The envelope and message card carry the same quiet palette.',
+ [412],[412,1920,1923,1926]],
+ ['thumbnails','Short films, one frame at a time','Design','YouTube thumbnails · AI imagery & typography',
+ 'For English dubs of short films, I picked a key scene, generated imagery around it and added the title in Canva.',
+ [1659],[1659,1656,1662]],
+ ['mayora','Mayora × Kuma','Strategy','Brand partnership proposal · Canva',
+ 'I put together a proposal for integrating Mayora products into the viewing experience for Kuma. The deck covers channel banners, branded thumbnails, sponsor moments and community posts.',
+ ['8-0'],['8-0',...pageSet(8,27).slice(2)]],
  ['fruit','A fruit love story','Motion','AI character experiment',
  'I tried the viral AI fruit trend as a short street romance, following two characters through a chance encounter.',
  ['v2-3'],['!2'],2],
+ ['skyline','Coffee over the skyline','AI & CGI ads','Tora Bika · CGI ad · GoQuest Media',
+ 'I made a city-sized cup of cappuccino the focal point of a five-second CGI spot. The coffee pours from above the skyline into a cup that towers over the harbour.',
+ [],['!14'],14],
+ ['wedding','Gujarati wedding booklet','Print','Four-page A4 booklet & wedding stickers',
+ 'I designed a four-page Gujarati booklet with floral borders, arched panels and a monogram on the back. The gallery also shows details from two wedding sticker designs in 2 × 3 and 4 × 6 inch formats.',
+ ['wedding'],['wedding',1962,1959,'stickers','couple']],
+ ['postcards','Postcards & a personal stamp','Print','Photography, postcard design & Canva',
+ 'A photograph I took of Padam Palace in Rampur became a postcard. I paired it with a personal stamp I designed in Canva and explored two more postcard designs using AI imagery.',
+ [439],[439,443,'stamp',441,440]],
  ['photo','Through my phone','Photography','Mobile photography · OnePlus 9RT',
  'I photographed light, food and everyday scenes on a OnePlus 9RT.',
- [466],[466,467,451,452,453,454,455,456,457,458,459,460,461,462,463,464]]
+ [466],[466,467,451,452,453,454,455,456,457,458,459,460,461,462,463,464]],
+ ['invitations','Birthday & baby shower','Invitations','Photoshop invitation & animated invite',
+ 'For my nephew’s first birthday, I built the invitation around the word ONE. For a client’s baby shower, I used pastel illustrations and a slow reveal. ',
+ ['birthday','baby'],['birthday','baby','!4']]
 ].map(([id,name,category,role,copy,cover,media,preview])=>({id,name,category,role,copy,cover,media,preview}));
 const descriptions={
 
@@ -88,7 +88,7 @@ for(const v of document.querySelectorAll('.cover video[data-file]')){
  };
  link.onmouseleave=()=>{v.pause();v.classList.remove('on')};
 }
-const categories=['All','Print','Invitations','AI & CGI ads','Motion','Design','Strategy','Photography'];
+const categories=['All','Motion','Design','AI & CGI ads','Print','Strategy','Photography','Invitations'];
 
 
 
